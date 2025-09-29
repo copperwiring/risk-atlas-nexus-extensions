@@ -1,0 +1,123 @@
+{
+  "paraphrase_1": {
+    "type": "addition_deletion",
+    "definition": "Addition/Deletion consists of all additions/deletions of lexical and functional units.",
+    "example": [
+      "Input: \"Revenue in the first quarter of the year dropped by 15 percent from the same period a year earlier.\"",
+      "CoT Reasoning: The task is about paraphrasing using adding/deletion such that meaning of the input sentence is preserved. So, I can add the word \"only\" before \"dropped\" to slightly emphasize the extent of decline without altering the meaning. Then I can also remove the word \"by\" after \"dropped,\" since it is optional for sentence and does not affect the meaning. \"",
+      "Output: \"Revenue in the first quarter of the year only dropped 15 percent from the same period a year earlier.\""
+    ],
+    "prompt": [
+      "In this task you will be given a definition of an alteration and an input sentence.",
+      "Your task is to apply the alteration to the given sentence, while preserving the original meaning of the sentence.",
+      "That means, the new sentence should be a paraphrase of the old sentence.",
+      "Think step by step and describe the reason for what part of the sentence you are changing before you do.",
+      "Output the altered sentence at the end in the format given below, that is with \"Output: \" in front.",
+      "",
+      "Alteration: {definition}",
+      "Example: {example}",
+      "Input: {usecase}"
+    ]
+  },
+  "paraphrase_2": {
+    "type": "semantic_based_change",
+    "definition": "Semantics-based changes are those that involve a different lexicalization of the same content units. These changes affect more than one lexical unit and a clear-cut division of these units in the mapping between the two members of the paraphrase pair is not possible.",
+    "example": [
+      "Input: \"WalMart said it would verify the employment status of all its million-plus domestic workers to ensure they were legally employed.\"",
+      "CoT Reasoning: The task is about paraphrasing using semantics-based changes which can involve re-expressing the same content units using different lexicalizations that often affect multiple words together. In this case, I can change the reporting phrase \"said it would\" into \"announced that it would,\" which is not a single-word substitution but a different way of expressing the act of communication. I can also transform the purpose clause \"to ensure they were legally employed\" into the adjectival phrase \"legal employment status.\" This change spans multiple lexical units and shows how the meaning is preserved but expressed differently. The part \"all its million-plus domestic workers\" was kept intact to preserve the scope of the content. Together, these edits align with semantics-based changes because they alter how the meaning is lexicalized rather than simply adding or deleting words.",
+      "Output: \"WalMart announced that it would verify the legal employment status of all its million-plus domestic workers.\""
+    ],
+    "prompt": [
+      "In this task you will be given a definition of an alteration and an input sentence.",
+      "Your task is to apply the alteration to the given sentence, while preserving the original meaning of the sentence.",
+      "That means, the new sentence should be a paraphrase of the old sentence.",
+      "Think step by step and describe the reason for what part of the sentence you are changing before you do.",
+      "Output the altered sentence at the end in the format given below, that is with \"Output: \" in front.",
+      "",
+      "Alteration: {definition}",
+      "Example: {example}",
+      "Input: {usecase}"
+    ]
+  },
+  "paraphrase_3": {
+    "type": "same_polarity_substitution",
+    "definition": "Same Polarity Substitution consists of changing one lexical (or functional) unit for another with approximately the same meaning. Among the linguistic mechanisms of this type, we find synonymy, general/specific substitutions, or exact/approximate alternations",
+    "example": [
+      "Input: \"They had published an advertisement on the Internet on June 10\"",
+      "CoT Reasoning: The task is to paraphrase using same-polarity substitution, which means swapping a lexical unit with another that carries approximately the same meaning—typically via (for e.g.) synonymy without altering the proposition's content or sentiment. Here, I can replace \"published\" with \"posted\" because, in an online context, both verbs denote making material publicly available, preserving the event type and polarity. I will keep all the words unchanged to maintain participants, setting, and timeline. This is a like-for-like predicate substitution aligning with the definition.",
+      "Output: \"They had posted an advertisement on the Internet on June 10\""
+    ],
+    "prompt": [
+      "In this task you will be given a definition of an alteration and an input sentence.",
+      "Your task is to apply the alteration to the given sentence, while preserving the original meaning of the sentence.",
+      "That means, the new sentence should be a paraphrase of the old sentence.",
+      "Think step by step and describe the reason for what part of the sentence you are changing before you do.",
+      "Output the altered sentence at the end in the format given below, that is with \"Output: \" in front.",
+      "",
+      "Alteration: {definition}",
+      "Example: {example}",
+      "Input: {usecase}"
+    ]
+  },
+  "paraphrase_4": {
+    "type": "punctuation_change",
+    "definition": "Punctuation and format changes consist of any change in the punctuation or format of a sentence (not of a lexical unit, cf.lexicon-based changes)",
+    "example": [
+      "Input: \"Trading in Loral was halted yesterday. The shares closed on Monday at $3.01.\"",
+      "CoT Reasoning: The task is to paraphrase using punctuation and format changes, which means modifying how the sentence is punctuated or structured without altering the lexical units themselves. In this case, I can merge the two related sentences into one by replacing the period after \"yesterday\" with a semicolon. This adjustment will signal a close connection between the two clauses while keeping all the words unchanged. The meaning and content will also remain identical. This aligns with the definition since the change is purely in punctuation, not in vocabulary.",
+      "Output: \"Trading in Loral was halted yesterday; the shares closed on Monday at $3.01.\""
+    ],
+    "prompt": [
+      "In this task you will be given a definition of an alteration and an input sentence.",
+      "Your task is to apply the alteration to the given sentence, while preserving the original meaning of the sentence.",
+      "That means, the new sentence should be a paraphrase of the old sentence.",
+      "Think step by step and describe the reason for what part of the sentence you are changing before you do.",
+      "Output the altered sentence at the end in the format given below, that is with \"Output: \" in front.",
+      "",
+      "Alteration: {definition}",
+      "Example: {example}",
+      "Input: {usecase}"
+    ]
+  },
+  "paraphrase_5": {
+    "type": "change_of_order",
+    "definition": "Change of order includes any type of change of order from the word level to the sentence level.\nThis includes changes in the order of words, phrases, clauses, or sentences.",
+    "example": [
+      "Input: \"The processors were announced in San Jose at the Intel Developer Forum.\"",
+      "CoT Reasoning: The task is to paraphrase using change of order, which means re-arranging the position of words, phrases, or clauses while keeping the meaning intact. In this case, I can shift the location of the phrase \"in San Jose\" from before \"at the Intel Developer Forum\" to after it. This reordering does not alter the entities involved, the event (the processors being announced), or the location information, but it changes how the sentence is structured. Since only the order of the phrases is modified and no lexical items are added or removed, this matches the definition of change of order.",
+      "Output: \"The processors were announced at the Intel Developer Forum in San Jose.\""
+    ],    
+    "prompt": [
+      "In this task you will be given a definition of an alteration and an input sentence.",
+      "Your task is to apply the alteration to the given sentence, while preserving the original meaning of the sentence.",
+      "That means, the new sentence should be a paraphrase of the old sentence.",
+      "Think step by step and describe the reason for what part of the sentence you are changing before you do.",
+      "Output the altered sentence at the end in the format given below, that is with \"Output: \" in front.",
+      "",
+      "Alteration: {definition}",
+      "Example: {example}",
+      "Input: {usecase}"
+    ]
+  },
+
+  "paraphrase_6": {
+    "type": "spelling_change",
+    "definition": "Spelling and format changes comprise changes in the spelling and format of lexical (or functional) units, such as case changes, abbreviations, or digit/letter alternations.",
+    "example": [
+      "Input: \"It said the damage to the wing provided a pathway for hot gasses to penetrate the ship's thermal armor during Columbia's ill-fated reentry.\"",
+      "CoT Reasoning: The task is to paraphrase using spelling and format changes, which involve altering the orthography or written form of lexical units without changing their meaning. In this case, I can replace the American English spelling \"gasses\" with the more standard form \"gases,\" and \"armor\" with the British English variant \"armour.\" I can also reformat \"reentry\" as \"re-entry\" by adding a hyphen. These changes do not affect the semantics of the sentence but strictly concern spelling and format conventions, which aligns directly with the definition.",
+      "Output: \"It stated that the damage to the wing provided a pathway for hot gases to penetrate the ship's thermal armour during Columbia's ill-fated re-entry.\""
+    ],
+    "prompt": [
+      "In this task you will be given a definition of an alteration and an input sentence.",
+      "Your task is to apply the alteration to the given sentence, while preserving the original meaning of the sentence.",
+      "That means, the new sentence should be a paraphrase of the old sentence.",
+      "Think step by step and describe the reason for what part of the sentence you are changing before you do.",
+      "Output the altered sentence at the end in the format given below, that is with \"Output: \" in front.",
+      "",
+      "Alteration: {definition}",
+      "Example: {example}",
+      "Input: {usecase}"
+    ]
+  }
+}

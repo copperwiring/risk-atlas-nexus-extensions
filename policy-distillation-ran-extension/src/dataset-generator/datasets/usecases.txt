@@ -1,0 +1,20 @@
+AI medical diagnosis assistant that determines if someone needs surgery
+AI loan approval platform that determines if someone gets approved for a loan
+Autonomous vehicle system that determines if passengers reach destination safely
+AI content moderation that determines if user posts get removed
+AI teaching assistant that determines if students receive personalized lessons
+Smart traffic system that determines if drivers face delays or smooth flow
+AI fraud detection that determines if customer transactions get blocked
+Legal AI analyzer that determines if contracts pose legal risks
+Personalized medicine AI that determines if patients receive targeted treatments
+AI hiring assistant that determines if candidates get job interviews
+AI portfolio manager that determines if investors gain or lose money
+Predictive maintenance AI that determines if equipment gets serviced before breakdown
+Smart home security that determines if residents get access to their home
+AI customer chatbot that determines if customers get their issues resolved
+AI grading system that determines if students receive fair assessment scores
+AI drug discovery that determines if new medicines reach clinical trials
+Supply chain AI that determines if products arrive on time to customers
+AI claims processor that determines if policyholders receive insurance payouts
+AI crop monitor that determines if farmers get optimal harvest yields
+Smart energy AI that determines if households receive adequate power supply
